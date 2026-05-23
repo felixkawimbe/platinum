@@ -1,0 +1,6 @@
+System Admin: admin@platinumcourier.com
+Operations Manager: manager@platinumcourier.com
+Kitwe Branch Manager: branch@platinumcourier.com
+Drivers (1, 2, 3): driver1@platinumcourier.com, driver2@platinumcourier.com, driver3@platinumcourier.com
+Standard Customers: customer1@platinumcourier.com, customer2@platinumcourier.com
+Standard Password for All Accounts: admin123
